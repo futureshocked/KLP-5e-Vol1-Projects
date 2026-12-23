@@ -47,6 +47,17 @@ The blinker board refers to KiCad's standard 3D models through the `${KICAD10_3D
 variable, which KiCad 10 sets for you. If the 3D viewer shows a bare board, open
 **Preferences, Configure Paths** and check that the variable points at KiCad's `3dmodels` folder.
 
+### The footprint of C2 in the blinker
+
+`C2` is a 10 µF electrolytic capacitor, which is polarised. The files in `ch02-blinky/` use KiCad's
+non-polarised footprint for it, `C_Radial_D4.0mm_H5.0mm_P1.50mm`, as did earlier copies of the
+Chapter 2 footprint table. The better choice is `CP_Radial_D4.0mm_P1.50mm`, in the same
+`Capacitor_THT` library. The schematic symbol is correct, so leave it as it is.
+
+The board works as it is, because both footprints have the same pad positions, pad size and holes.
+The `C_` footprint has no polarity mark, so check the direction when you solder `C2`. The positive
+(longer) lead goes in pad 1, on the `TIMING` net, and the negative lead goes in pad 2, on `GND`.
+
 ## If your result differs from the book
 
 The projects here are the author's finished versions. Your own may look a little different, and
