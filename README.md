@@ -58,6 +58,21 @@ The board works as it is, because both footprints have the same pad positions, p
 The `C_` footprint has no polarity mark, so check the direction when you solder `C2`. The positive
 (longer) lead goes in pad 1, on the `TIMING` net, and the negative lead goes in pad 2, on `GND`.
 
+### Correction to the solar supply (26 December 2026)
+
+**If you ordered or built the `ch09-solar-psu/` board from files downloaded before this date, don't
+connect a battery until pin 3 of `SW1` is isolated from ground.** Pin 3 was wired to `GND`. Pin 1 is
+the switch's moving contact and carries the battery's positive side, so moving the switch to OFF
+short-circuited the battery. The ERC and DRC don't report this.
+
+1. **`SW1`:** pin 3 now has a no-connect flag and is isolated from the ground pour.
+2. **`C2`:** it is a polarised electrolytic, so it now uses the `C_Polarized` symbol and the
+   `CP_Radial_D5.0mm_P2.00mm` footprint. The pads are in the same places as before. The positive
+   (longer) lead goes in pad 1, on `OUT_P`.
+
+The schematic, board, Gerbers and BOM are all corrected. If you have the old Gerbers, delete them and
+download the new ones. Some figures in Chapter 9 may still show pin 3 on `GND`.
+
 ## If your result differs from the book
 
 The projects here are the author's finished versions. Your own may look a little different, and

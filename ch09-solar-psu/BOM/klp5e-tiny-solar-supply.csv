@@ -1,6 +1,6 @@
 Reference,Value,Footprint,Qty,DNP,Exclude from BOM,Exclude from Board,Datasheet
 C1,"4.7 uF, 50 V",Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,1,,,,
-C2,"22 uF, 10 V",Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm,1,,,,
+C2,"22 uF, 10 V",Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,1,,,,
 C3,"10 pF, 50 V",Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,1,,,,
 "D1,D2",SS14,footprints:SMA,2,,,,
 "J1,J2,J3",Conn_01x02_Pin,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,3,,,,
